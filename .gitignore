@@ -1,0 +1,8 @@
+.env
+.vscode/
+bin/
+dist/
+tmp/
+*.log
+.DS_Store
+main
